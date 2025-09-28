@@ -1,0 +1,441 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Nav Start */
+body{
+  overflow-x: hidden;
+}
+nav{
+  width: 100%;
+  height: 12vh;
+  background-color: #fff;
+  color: #333;
+  padding: 1rem;
+}
+.logo{
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0.4em 3em;
+}
+ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+}
+ul li{
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 5px;
+  position: relative;
+bottom: 2.4rem;
+left: 12rem;
+}
+/* Nav End */
+
+/* Hero Section Start */
+.hero {
+  width: 100%;
+  height: 88vh;
+  background: url('../public/images/intro-bg.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  position: relative; /* important for overlay */
+  z-index: 1;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(128, 128, 128, 0.5); /* grey with 50% opacity */
+  z-index: -1; /* keeps overlay behind the content */
+}
+
+
+.h-one{
+  font-size: 6rem;
+  color: #ffffff;
+  margin-bottom: 2rem;
+  width: 60%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+  color: #ffffff;
+  margin-bottom: 2rem;
+  width: 700px;
+}
+.btn{
+  padding: 0.8rem 2rem;
+  font-size: 1.2rem;
+  color: #fff;
+  /* background-image: linear-gradient(to right, #69b5fd, #1a8deb); */
+  background-image: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+} 
+/* end heor section */
+
+/* Features Section Start */
+.features{
+  width: 100%;
+  height: 80vh;
+  background-color: #f9f9f9;
+  /* display: flex; */
+  /* justify-content: center; */
+  /* align-items: center; */
+  text-align: center;
+  /* flex-direction: column; */
+  position: relative; /* important for overlay */
+  /* z-index: 1; */
+  /* padding: 2rem; */
+  /* border: 2px solid red; */
+  padding: 10px 20px;
+  font-size: 30px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.cards-sec{
+  width: 100%;
+  height: 65vh;
+  /* border: 2px solid blue; */
+  padding: 10px 20px;
+  display: flex;
+}
+.cardOne{
+  width: 25%;
+  height: 60vh;
+  /* border: 2px solid green; */
+  margin: 0 10px  ;
+  background-color: rgba(240, 234, 234, 0.671);
+  border-radius: 5px;
+}
+.icon{
+  font-size: 3rem;
+  /* color: #1a8deb; */
+  margin: 1.5rem 0;
+  width: 150px;
+  /* border: 2px solid red; */
+  height: 150px;
+  border-radius: 50%;
+  margin-left: 4rem;
+    /* background-image: linear-gradient(to right, #69b5fd, #1a8deb); */
+background-image: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+
+}
+.h-three{
+  font-size: 2rem;
+  margin: 1.5rem 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.para{
+  font-size: 1.2rem;
+  margin: 1.5rem 0;
+  color: #333;
+  width: 300px;
+  padding: 10px 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+  }
+  #emoji{
+    font-size: 4rem;
+    margin-top: 2.5rem;
+    color: #fff;
+  }
+/* end section */
+/* About Section Start */
+.main-parent{
+  /* border: 2px solid red; */
+  width: 100%;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 10px 20px ;
+}
+.child-one{
+  width: 40%;
+  height: 60vh;
+  /* border: 2px solid green; */
+    margin-top: 1rem;
+    background-image: url(/public/images/about.jpg.jpeg);
+}
+
+.child-two{
+  width: 40%;
+  height: 60vh;
+  /* border: 2px solid green; */
+    margin-top: 1rem;
+
+}
+.child-two h1{
+  padding: 10px 20px;
+  font-size: 40px;
+}
+.child-two p{
+  color: rgb(170, 153, 153);
+  padding: 10px 20px;
+  width: 500px;
+}
+.child-two h3{
+  padding: 10px 20px;
+  font-size: 25px;
+}
+.children-one{
+  width: 35%;
+  height: 15vh;
+  /* border: 2px solid red; */
+}
+.parent{
+  display: flex;
+  gap: 50px;
+  
+}
+.children-one{
+  position: relative;
+  left: 1.5rem;
+}
+#paragraph{
+  position: relative;
+  bottom: 40px;
+}
+#paragraph-one{
+  position: relative;
+  bottom: 75px;
+}
+#check{
+  color: #1a8deb;
+}
+/* end section */
+/* new section */
+.main-section{
+  width: 100%;
+  height: 142vh;
+  /* border: 2px solid red; */
+    /* background-image: linear-gradient(to right, #69b5fd, #1a8deb); */
+background-image: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+    padding: 10px 20px;
+    /* display: flex;
+    justify-content: center;
+    text-align: center; */
+}
+.under-section-one{
+  height: 20vh;
+  /* border: 2px solid green; */
+  padding: 10px 20px;
+  text-align: center;
+}
+.under-section-one h1{
+  font-size: 50px;
+    color: rgb(255, 255, 255);
+
+
+}
+.under-section-one p{
+  /* font-size: 50px; */
+  color: rgb(223, 222, 222);
+  position: relative;
+  /* text-align: center; */
+  left: 18rem;
+
+}
+.icons-section{
+  width: 100%;
+  height: 118vh;
+  /* border: 2px solid red; */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5rem;
+  justify-content: center;
+  padding: 10px 20px;
+}
+.card-one{
+  width: 28%;
+  height: 50vh;
+  /* border: 2px solid green; */
+  /* display: flex; */
+  /* justify-content: center; */
+  padding: 10px 20px;
+  text-align: center;
+}
+.circle{
+  width: 120px;
+  height: 120px;
+  /* border: 2px solid red; */
+  border-radius: 50%;
+  /* justify-content: center; */
+  position: relative;
+  padding: 10px 20px;
+  background-image: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+
+  left: 5.8em;
+  
+}
+.card-one p{
+  width: 330px;
+  padding: 10px 20px;
+    color: rgb(223, 222, 222);
+  }
+  .card-one h1{
+    color: white;
+  }
+  #card-icon{
+    font-size: 50px;
+    margin-top: 1.5rem;
+    color: white;
+  }
+  /* end section */
+  /* new section */
+  #main-div{
+    width: 100%;
+    height: 150vh;
+    /* border: 2px solid green; */
+    padding: 10px 20px;
+ 
+  }
+  #h-head{
+    color: black;
+  }
+  .images{
+    width: 100%;
+    height: 125vh;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    gap: 5px;
+  }
+
+  /* ===== Common Image Styles with Overlay ===== */
+.img-one,
+.img-two,
+.img-three,
+.img-four,
+.img-five,
+.img-six,
+.img-seven,
+.img-eight,
+.img-nine {
+  width: 30%;
+  height: 40vh;
+  /* border: 2px solid green; */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;   /* ⭐ zaroori for overlay */
+  overflow: hidden;     /* overlay bahar na nikle */
+  cursor: pointer;
+}
+
+/* ===== Image Backgrounds ===== */
+.img-one {
+  background-image: url("/public/images/two img.jpeg");
+}
+.img-two {
+  background-image: url("/public/images/three img.jpeg");
+}
+.img-three {
+  background-image: url("/public/images/four img.jpeg");
+}
+.img-four {
+  background-image: url("/public/images/five img.jpeg");
+}
+.img-five {
+  background-image: url("/public/images/six img.jpeg");
+}
+.img-six {
+  background-image: url("/public/images/eight img.jpeg");
+}
+.img-seven {
+  background-image: url("/public/images/04-small.jpg.jpeg");
+}
+.img-eight {
+  background-image: url("/public/images/five img.jpeg");
+}
+.img-nine {
+  background-image: url("/public/images/two img.jpeg");
+}
+
+/* ===== Overlay (sab pe same effect) ===== */
+.img-one::after,
+.img-two::after,
+.img-three::after,
+.img-four::after,
+.img-five::after,
+.img-six::after,
+.img-seven::after,
+.img-eight::after,
+.img-nine::after {
+  content: "";
+  position: absolute;
+  bottom: -100%; /* start me neeche hidden */
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(26, 141, 235, 0.466); /* blue overlay */
+  transition: bottom 0.5s ease-in-out;
+  z-index: 1;
+}
+
+.img-one:hover::after,
+.img-two:hover::after,
+.img-three:hover::after,
+.img-four:hover::after,
+.img-five:hover::after,
+.img-six:hover::after,
+.img-seven:hover::after,
+.img-eight:hover::after,
+.img-nine:hover::after {
+  bottom: 0;
+}
+
+/* ===== Text Overlay ===== */
+.img-one .overlay-text,
+.img-two .overlay-text,
+.img-three .overlay-text,
+.img-four .overlay-text,
+.img-five .overlay-text,
+.img-six .overlay-text,
+.img-seven .overlay-text,
+.img-eight .overlay-text,
+.img-nine .overlay-text {
+  position: absolute;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ffffff;
+  font-size: 1rem;
+  opacity: 0;
+  z-index: 2;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  transition: opacity 0.5s ease-in-out;
+  text-align: center;
+}
+
+.img-one:hover .overlay-text,
+.img-two:hover .overlay-text,
+.img-three:hover .overlay-text,
+.img-four:hover .overlay-text,
+.img-five:hover .overlay-text,
+.img-six:hover .overlay-text,
+.img-seven:hover .overlay-text,
+.img-eight:hover .overlay-text,
+.img-nine:hover .overlay-text {
+  opacity: 1;
+}
